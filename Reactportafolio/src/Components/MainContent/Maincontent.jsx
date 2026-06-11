@@ -2,8 +2,9 @@ import "./Maincontent.css"
 
 export const Maincontent = () => {
     return(
-        <>  <main>
-                <div id="SM">
+        <>  
+            <main>
+                <div className="DM" id="SM">
                     <h1>
                         Sobre mi
                     </h1>
@@ -16,7 +17,7 @@ export const Maincontent = () => {
                         Officiis, ad corporis aliquid fuga soluta itaque reiciendis doloribus magnam?
                     </p>
                 </div>
-                <div id="HT">
+                <div className="DM" id="HT">
                     <h1>
                         Habilidades Tecnicas
                     </h1>
@@ -26,7 +27,7 @@ export const Maincontent = () => {
                         soluta molestias fugiat, dolore consequatur repudiandae.
                     </p>
                 </div>
-                <div id="MP">
+                <div className="DM" id="MP">
                     <h1>
                         Mis proyectos
                     </h1>
@@ -36,7 +37,7 @@ export const Maincontent = () => {
                          nisi ipsum neque impedit quia esse quo incidunt. Ipsum?
                     </p>
                 </div>
-                <div id="C">
+                <div className="DM" id="C">
                     <h1>
                         Contacto
                     </h1>
