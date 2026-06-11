@@ -8,22 +8,22 @@ export const Sidebar = () => {
                 <span>Alisson Jaramillo</span>        
                 <ul>
                     <li>
-                        <a href=''>
+                        <a href='#SM'>
                             Sobre mi
                         </a>
                     </li>
                     <li>
-                        <a href=''>
+                        <a href='#HT'>
                             Habilidades Tecnicas
                         </a>
                     </li>
                     <li>
-                        <a href=''> 
+                        <a href='#MP'> 
                             Mis proyectos
                         </a>
                     </li>
                     <li>
-                        <a href=''>
+                        <a href='#C'>
                             Contacto
                         </a>
                     </li>
