@@ -43,13 +43,19 @@ export const Maincontent = () => {
                     </h1>
                     <ul>
                         <li>
-                            Linkedin 
+                            <a href="https://co.linkedin.com/" target="blank">
+                                Linkedin 
+                            </a>
                         </li>
                         <li>
-                            WhatSapp
+                            <a href="https://www.whatsapp.com/?lang=es" target="blank"> 
+                                WhatSapp
+                            </a>
                         </li>
                         <li>
-                            GitHub
+                            <a href="https://github.com/AlissonJE" target="blank">
+                                GitHub
+                            </a>
                         </li>
                     </ul>
                 </div>
